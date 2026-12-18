@@ -127,10 +127,16 @@ Cross-product ranking is exploratory: separate product models have different eli
 
 The Executive Overview includes customer and recommendation KPIs, product distributions, top-ranked products, and candidate/experimental status. Product propensity and model governance pages are designed as additional report views.
 
-Add your own screenshots to `docs/screenshots/` and link them here:
-
 ```markdown
-![Executive overview](docs/screenshots/executive_overview.png)
+![Executive overview]
+<img width="896" height="502" alt="Executive Overview" src="https://github.com/user-attachments/assets/d34f5d15-5c0b-4bd8-92f2-bbfb3c0ac8bf" />
+
+![Model Performance & Governance]
+<img width="889" height="504" alt="Model Performance   Governance" src="https://github.com/user-attachments/assets/0062258c-9d35-4c4a-90a2-7c060df35c07" />
+
+![Product Propensity Analytics]
+<img width="892" height="503" alt="Product Propensity Analytics" src="https://github.com/user-attachments/assets/b7d22768-3fe8-4cd7-b7c9-141491a1700a" />
+
 ```
 
 ## Repository structure
