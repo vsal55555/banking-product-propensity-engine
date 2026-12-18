@@ -1,0 +1,5 @@
+Check,IssueCount,Status
+Missing Customer IDs,0,PASS
+Duplicate Customer-Product Records,0,PASS
+Invalid Adoption Probabilities,0,PASS
+Missing Model Status,0,PASS

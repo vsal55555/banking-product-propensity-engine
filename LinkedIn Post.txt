@@ -1,0 +1,52 @@
+OPTION 1: Technical and results-focused
+
+🏦 Project Completed: Banking Product Propensity Prediction & Recommendation Engine
+
+I've completed an end-to-end banking analytics and machine learning portfolio project built with Python, Pandas, scikit-learn, and Power BI.
+
+The business question: Which additional banking products might be relevant to existing customers?
+
+I developed six product-specific adoption propensity models covering Mobile Banking, Debit Cards, Credit Cards, Fixed Deposits, Savings Products, and Remittance Services.
+
+What I built:
+✅ Behavior-driven synthetic banking datasets and historical features
+✅ Logistic Regression, Random Forest, and Gradient Boosting comparisons
+✅ Chronological training, calibration, validation, and holdout testing
+✅ Customer-level recommendations and explainability
+✅ Model governance, monitoring reports, and a Power BI dashboard
+✅ 18 automated tests passed with pytest
+
+For the selected Mobile Banking model, the final synthetic holdout results were:
+• ROC-AUC: 0.6654
+• Average Precision: 0.1423
+• Precision@500: 16.20%
+• Lift@500: 2.07x
+
+The biggest learning was that accuracy alone can be misleading. Ranking metrics, probability calibration, historical data leakage prevention, and business governance matter just as much as training the model.
+
+This is a synthetic-data prototype, not a production banking decision system. Several product models remain experimental, and customer eligibility and consent are not verified.
+
+GitHub: [Add repository link]
+
+#DataEngineering #MachineLearning #Python #ScikitLearn #PowerBI #BankingAnalytics #PredictiveAnalytics #DataScience #FinTech #LearningInPublic
+
+
+OPTION 2: Business problem and learning journey
+
+🚀 From banking data to explainable product recommendations
+
+I've been working on a Banking Product Propensity Prediction & Recommendation Engine to explore how banks can use historical customer behavior to identify relevant products.
+
+Rather than stopping at a model notebook, I built a workflow covering synthetic data generation, historical feature engineering, six product models, probability calibration, ranked recommendations, governance checks, monitoring, and Power BI reporting.
+
+One key result: on the final synthetic Mobile Banking holdout, the top 500 ranked customers had a 16.2% observed adoption rate, approximately 2.07 times the eligible population's adoption rate. This measures ranking quality, not the causal effect of a campaign.
+
+I also learned why more features do not always improve a model, how extreme balances can distort individual predictions, and why weak product models must remain clearly labeled experimental.
+
+The project now includes 18 passing automated tests.
+
+Tools: Python, Pandas, scikit-learn, SQL/ETL concepts, Power BI, and pytest.
+
+GitHub: [Add repository link]
+
+#BankingTechnology #DataEngineering #MachineLearning #PowerBI #Python #FinTech #ModelGovernance #PortfolioProject

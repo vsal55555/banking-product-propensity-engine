@@ -1,0 +1,13 @@
+{
+    "Model": "LogisticRegression",
+    "Dataset": "FinalTest",
+    "Accuracy": 0.9219178082191781,
+    "Precision": 0.0,
+    "Recall": 0.0,
+    "F1": 0.0,
+    "ROC_AUC": 0.6654483883371133,
+    "AveragePrecision": 0.14231874374059733,
+    "BrierScore": 0.07010777853378215,
+    "PrecisionAt500": 0.162,
+    "LiftAt500": 2.0747368421052634
+}

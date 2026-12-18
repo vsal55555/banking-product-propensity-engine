@@ -1,0 +1,7 @@
+RecommendedProduct,ModelStatus,ValidationROC_AUC,ValidationLiftAt500,RecommendationCount,AveragePredictedProbability
+Credit Card,Experimental,0.5373,2.074,9448,0.010969305496787657
+Debit Card,Experimental,0.5687,1.4165,6400,0.07700631291362206
+Fixed Deposit,Experimental,0.5448,2.6366,9228,0.015050660839329641
+Mobile Banking,Candidate,0.67,2.1914,6350,0.08464157906782309
+Remittance Services,Candidate,0.6192,2.3997,8276,0.03423405588911109
+Savings Products,Experimental,0.5228,1.2598,7194,0.05548659944407091
